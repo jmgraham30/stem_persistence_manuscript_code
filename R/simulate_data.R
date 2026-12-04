@@ -121,6 +121,6 @@ fall <- do.call(rbind, rows)
 gr_ids <- sample(unique(fall$`Anonymous Student ID`), 30)
 fall$Academic_Class[fall$`Anonymous Student ID` %in% gr_ids & !duplicated(fall$`Anonymous Student ID`)] <- "GR"
 
-write.csv(fall, "synthetic_enrollment_data.csv", row.names = FALSE, na = "")
+write.csv(fall, "data/synthetic_enrollment_data.csv", row.names = FALSE, na = "")
 cat(sprintf("Wrote synthetic_enrollment_data.csv: %d rows, %d students\n",
             nrow(fall), length(unique(fall$`Anonymous Student ID`))))

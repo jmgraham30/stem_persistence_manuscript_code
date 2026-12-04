@@ -33,7 +33,7 @@ library(MatchIt)     # propensity score matching
 library(broom)       # tidy model output
 
 # ---- User settings ----------------------------------------------------------
-DATA_FILE <- "synthetic_enrollment_data.csv"   # path to the enrollment file (.csv or .xlsx)
+DATA_FILE <- "data/synthetic_enrollment_data.csv"   # path to the enrollment file (.csv or .xlsx)
 OUT_DIR   <- "results"                        # folder for the output tables
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
