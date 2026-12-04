@@ -12,7 +12,7 @@ enrollment data cannot be shared because they are protected student records.
 
 ## How to run
 
-1. Put the data file in the working directory (or change `DATA_FILE` at the top of `analysis.R`).
+1. Put the data file in the `data/` directory (or change `DATA_FILE` at the top of `analysis.R`).
    To try the code without the real data, run `source("simulate_data.R")` first.
 2. Run `source("analysis.R")`. On the synthetic data this takes about 15 seconds.
 3. Output tables are printed and saved in `results/` (odds ratios for all models, sample sizes,
